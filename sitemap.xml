@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://MarABY-sys.github.io/MarabyMCP/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://MarABY-sys.github.io/MarabyMCP/index.html</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://MarABY-sys.github.io/MarabyMCP/about.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://MarABY-sys.github.io/MarabyMCP/resources.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://MarABY-sys.github.io/MarabyMCP/blog.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://MarABY-sys.github.io/MarabyMCP/blog-article-artisanal-bread-paris.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://MarABY-sys.github.io/MarabyMCP/blog-article-fermentation-culture.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://MarABY-sys.github.io/MarabyMCP/blog-article-social-role-boulangeries.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://MarABY-sys.github.io/MarabyMCP/contact.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://MarABY-sys.github.io/MarabyMCP/privacy.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://MarABY-sys.github.io/MarabyMCP/terms.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://MarABY-sys.github.io/MarabyMCP/faq.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+</urlset>
